@@ -70,5 +70,17 @@
     "layer": "News",
     "ticker": "AMPX",
     "reason": "\u05e1\u05d9\u05d5\u05d5\u05d2 \u05dc\u05d0 \u05d6\u05de\u05d9\u05df"
+  },
+  {
+    "id": "8fabdaf41fdfbc",
+    "tid": "t:fa56023a717ca3",
+    "title": "Group14 and Amprius Scale U.S. Battery Supply Chain to Power Next-Gen Defense and Drone Applications",
+    "source": "Yahoo",
+    "link": "https://finnhub.io/api/news?id=7672c642378821e9cc9d1160207ac18a20d69e41cefd395998d1f3d0d6ba90d4",
+    "published": "2026-12-08T14:00:00+00:00",
+    "summary": "Group14 Technologies, the world's leading manufacturer of advanced silicon battery materials, and Amprius Technologies, Inc., a leader in next-generation silicon-anode lithium-ion batteries, today announced a multi-year commercial supply agreement to",
+    "layer": "News",
+    "ticker": "AMPX",
+    "reason": "\u05e1\u05d9\u05d5\u05d5\u05d2 \u05dc\u05d0 \u05d6\u05de\u05d9\u05df"
   }
 ]
