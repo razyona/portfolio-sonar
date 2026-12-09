@@ -82,5 +82,17 @@
     "layer": "News",
     "ticker": "AMPX",
     "reason": "\u05e1\u05d9\u05d5\u05d5\u05d2 \u05dc\u05d0 \u05d6\u05de\u05d9\u05df"
+  },
+  {
+    "id": "4372086bc082f9",
+    "tid": "t:04cb85b3500a76",
+    "title": "Amprius Stock Has The Bull Case Changed After Domestic Battery Supply Deal",
+    "source": "Yahoo",
+    "link": "https://finnhub.io/api/news?id=20ee8a0d64396998dc48a13b4bc1bbb366a8567810c83e8cd0851db56ea1b4de",
+    "published": "2026-12-09T02:09:53+00:00",
+    "summary": "Group14 Technologies recently announced a multi-year agreement to supply its SCC55 silicon carbon anode material to Amprius Technologies for extreme performance, NDAA compliant battery cells aimed at defense and aerospace customers. The deal gives Am",
+    "layer": "News",
+    "ticker": "AMPX",
+    "reason": "\u05e1\u05d9\u05d5\u05d5\u05d2 \u05dc\u05d0 \u05d6\u05de\u05d9\u05df"
   }
 ]
