@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "24d248f6d1cfeb",
+    "tid": "t:6bd123cb4324ce",
+    "title": "Amprius Technologies Hits a Major Milestone With Bigger Catalysts Ahead",
+    "source": "Yahoo",
+    "link": "https://finnhub.io/api/news?id=f26fa1bb7bf6e67fa464dc7686c720f073682c4e82809529d391991605debdcc",
+    "published": "2026-12-21T17:40:00+00:00",
+    "summary": "Amprius Technologies opened its expanded Fremont pilot line, a step toward NDAA-compliant battery production in 2027. Analysts hold a consensus Buy rating with significant implied upside despite execution risks.",
+    "layer": "News",
+    "ticker": "AMPX",
+    "reason": "\u05e1\u05d9\u05d5\u05d5\u05d2 \u05dc\u05d0 \u05d6\u05de\u05d9\u05df"
+  },
+  {
+    "id": "79cb7f5050ff41",
+    "tid": "t:6dacbd8df20a87",
+    "title": "Sivers f\u00e5r order v\u00e4rd 5,8 miljoner dollar - EFN",
+    "source": "EFN",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PVDJPNUhXc2Q1T3VCSGxaNmQxcWtnNFllT1lhMENjMEQxdk45ZGxTdjQxcUVsTW1YOW1xZENWemR5emdRX0NTS2ZEUUhFZTBvejgzY2E0LVlNT3NqQ2tFV2ZQUWRNd1k?oc=5",
+    "published": "Tue, 22 Dec 2026 06:18:13 GMT",
+    "summary": "Sivers f\u00e5r order v\u00e4rd 5,8 miljoner dollar&nbsp;&nbsp;EFN",
+    "layer": "News",
+    "ticker": "SIVE.ST",
+    "reason": "\u05e1\u05d9\u05d5\u05d5\u05d2 \u05dc\u05d0 \u05d6\u05de\u05d9\u05df"
+  },
+  {
+    "id": "5e7c55b406a6c6",
+    "tid": "t:d409bb0a0c5f21",
+    "title": "Sivers f\u00e5r laserorder v\u00e4rd 61 miljoner kronor - DI",
+    "source": "DI",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XUEltQkNqRXFsUUpCeG1jTENZNE5aSE96T0VFSnUzWTl4UHg2bGV3ZzMyWktWOFN2WWk2blNvVXljVUd3TWR2QzZIZG9oMTlVNHJIakZLN2UwYVNVQ1B4NnRxTkJqbDVaMkE3MlRZQ25hSndFRHVMdQ?oc=5",
+    "published": "Tue, 22 Dec 2026 06:25:30 GMT",
+    "summary": "Sivers f\u00e5r laserorder v\u00e4rd 61 miljoner kronor&nbsp;&nbsp;DI",
+    "layer": "News",
+    "ticker": "SIVE.ST",
+    "reason": "\u05e1\u05d9\u05d5\u05d5\u05d2 \u05dc\u05d0 \u05d6\u05de\u05d9\u05df"
+  },
+  {
+    "id": "354245d8f4faef",
+    "tid": "t:3d83c0aad86a77",
+    "title": "Sivers f\u00e5r order v\u00e4rd 5,8 miljoner dollar - Placera.se",
+    "source": "Placera.se",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQUl6UkljcTZLVkNrdE5sVFdydURIRkdwb3FLZXEwZjBfRkxyM3BZWGlzeUNsTUNyQ1VOVDJGLTloQ3dLY04zaXctc2p0TXlPMFRHcVJ4VF9sZXlPQjlKbW50OGNxZFRoeGd2WExiMWVVU2I4Vk41WmFoZ090V0tlSTZBUHhySEFqVkI4?oc=5",
+    "published": "Tue, 22 Dec 2026 06:33:57 GMT",
+    "summary": "Sivers f\u00e5r order v\u00e4rd 5,8 miljoner dollar&nbsp;&nbsp;Placera.se",
+    "layer": "News",
+    "ticker": "SIVE.ST",
+    "reason": "\u05e1\u05d9\u05d5\u05d5\u05d2 \u05dc\u05d0 \u05d6\u05de\u05d9\u05df"
+  }
+]
